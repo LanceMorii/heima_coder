@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>vue-快速入门</title>
+</head>
+<body>
+<div id="app">
+    <h1>
+        {{message}}
+    </h1>
+    <h1>
+        {{count}}
+    </h1>
+</div>
+<script type="module">
+    //引入vue的createapp模块
+    import {createApp} from 'https://unpkg.com/vue@3/dist/vue.esm-browser.js';
+
+    createApp({
+        data() {
+            return {
+                message: 'hello world',
+                count: 100
+            }
+        }
+    }).mount('#app')
+</script>
+
+</body>
+</html>

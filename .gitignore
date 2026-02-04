@@ -1,0 +1,40 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor/IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Build outputs
+out/
+*/out/
+**/target/
+**/build/
+
+# Logs
+*.log
+
+# Archive & temp
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# Maven/Gradle
+/.mvn/wrapper/maven-wrapper.jar
+**/.gradle/
+
+# Node
+**/node_modules/
+
+# Local env
+.env
+.env.*
+
+# AI chat attachments (local temp copies)
+ai-chat-attachment-*.png

@@ -1,3 +1,6 @@
 spring:
   application:
     name: HelloWorld
+    #更改项目的端口号
+server:
+  port: 8080

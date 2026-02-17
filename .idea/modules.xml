@@ -7,7 +7,7 @@
       <module fileurl="file://$PROJECT_DIR$/MyStream/MyStream.iml" filepath="$PROJECT_DIR$/MyStream/MyStream.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/heima_coder.iml" filepath="$PROJECT_DIR$/.idea/heima_coder.iml" />
       <module fileurl="file://$PROJECT_DIR$/kuangshen/kuangshen.iml" filepath="$PROJECT_DIR$/kuangshen/kuangshen.iml" />
-      <module fileurl="file://$PROJECT_DIR$/mybatis-01.iml" filepath="$PROJECT_DIR$/mybatis-01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Mybatis-study/mybatis-01/mybatis-01.iml" filepath="$PROJECT_DIR$/Mybatis-study/mybatis-01/mybatis-01.iml" />
       <module fileurl="file://$PROJECT_DIR$/student_manager/student_manager.iml" filepath="$PROJECT_DIR$/student_manager/student_manager.iml" />
     </modules>
   </component>

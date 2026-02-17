@@ -38,3 +38,5 @@ out/
 
 # AI chat attachments (local temp copies)
 ai-chat-attachment-*.png
+.idea/compiler.xml
+.idea/modules.xml

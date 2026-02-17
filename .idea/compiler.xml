@@ -9,8 +9,8 @@
         <outputRelativeToContentRoot value="true" />
         <module name="aliyun" />
         <module name="JavaWeb" />
+        <module name="HelloWorldSpringBoot" />
         <module name="mybatis-01" />
-        <module name="HelloWorld" />
       </profile>
       <profile name="Annotation profile for springboot-web-01" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
@@ -30,7 +30,7 @@
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
-      <module name="HelloWorld" options="-parameters" />
+      <module name="HelloWorldSpringBoot" options="-parameters" />
       <module name="JavaWeb" options="-parameters" />
       <module name="aliyun" options="-parameters" />
       <module name="springboot-web-01" options="-parameters" />
